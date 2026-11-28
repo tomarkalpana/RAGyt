@@ -1,0 +1,28 @@
+# Python virtual environments and generated files
+backend/.venv/
+backend/__pycache__/
+backend/.pytest_cache/
+backend/**/__pycache__/
+backend/*.egg-info/
+backend/.pip-install*.log
+backend/.test-artifacts/
+*.py[cod]
+
+# JavaScript dependencies and builds
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# Local configuration and application data
+.env
+backend/.env
+data/chroma/*
+!data/chroma/.gitkeep
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
